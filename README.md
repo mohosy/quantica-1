@@ -1,20 +1,19 @@
 # Quantica
 
-One-qubit quantum circuit simulator with visual state analytics.
+One-qubit quantum circuit simulator with visual state evolution.
 
 ## Features
-- Gate-sequence builder (`H`, `X`, `Y`, `Z`, `S`, `T`)
-- Complex-amplitude state evolution
-- Bloch sphere trajectory (projected) visualization
-- Measurement probability bars for `|0>` and `|1>`
+- Gate sequence builder (`H`, `X`, `Y`, `Z`, `S`, `T`)
+- Complex amplitude updates from gate matrices
+- Bloch trajectory rendering (x-z projection)
+- Measurement probability bars and live amplitude readout
 
 ## Run
 1. Open `index.html` in a browser.
-2. Add gates to the track.
-3. Use **Run Circuit** or **Step** to inspect transitions.
-4. Try **Random Circuit** for varied trajectories.
+2. Add gates and run or step through execution.
+3. Use random circuit generation for varied trajectories.
 
 ## Why this is recruiter-relevant
-- Demonstrates linear algebra + complex-state simulation
-- Clear separation of model, circuit execution, and visualization
-- Strong educational UX for advanced algorithmic concepts
+- Demonstrates linear algebra and complex-number simulation
+- Shows clear separation of model, execution, and visualization
+- Provides transparent runtime diagnostics for advanced concepts

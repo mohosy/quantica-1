@@ -1,13 +1,13 @@
 :root {
-  --bg: #0a0e15;
-  --bg2: #151f32;
-  --card: rgba(21, 31, 50, 0.9);
-  --line: rgba(109, 152, 233, 0.35);
-  --text: #ebf2ff;
-  --muted: #a9bde5;
-  --accent: #6d98e9;
-  --accent2: #7de6d0;
-  --danger: #de6f6f;
+  --bg: #0c0f18;
+  --bg2: #1b2440;
+  --card: rgba(27, 36, 64, 0.9);
+  --line: rgba(123, 154, 236, 0.35);
+  --text: #ecf2ff;
+  --muted: #b0c2ed;
+  --accent: #7b9aec;
+  --accent2: #79e8d0;
+  --danger: #df7171;
 }
 
 * { box-sizing: border-box; }
@@ -18,9 +18,9 @@ body {
   color: var(--text);
   font-family: "Segoe UI", "Trebuchet MS", sans-serif;
   background:
-    radial-gradient(circle at 12% 8%, rgba(109, 152, 233, 0.24), transparent 35%),
-    radial-gradient(circle at 86% 6%, rgba(125, 230, 208, 0.16), transparent 34%),
-    linear-gradient(145deg, #03060c, #0f1726 44%, #070c15);
+    radial-gradient(circle at 12% 8%, rgba(123, 154, 236, 0.22), transparent 35%),
+    radial-gradient(circle at 86% 5%, rgba(121, 232, 208, 0.16), transparent 34%),
+    linear-gradient(145deg, #04070e, #121a31 44%, #090f1d);
 }
 
 .shell {
@@ -29,7 +29,7 @@ body {
 }
 
 header h1 { margin: 0; }
-header p { margin-top: 0.42rem; color: var(--muted); }
+header p { margin: 0.42rem 0 0; color: var(--muted); }
 
 .layout {
   margin-top: 1rem;
@@ -64,56 +64,53 @@ select,
 button {
   border: 1px solid var(--line);
   border-radius: 0.58rem;
-  background: rgba(20, 31, 50, 0.84);
+  background: rgba(22, 31, 56, 0.84);
   color: var(--text);
-  padding: 0.47rem 0.66rem;
+  padding: 0.48rem 0.66rem;
 }
 
 button {
   cursor: pointer;
-  background: linear-gradient(150deg, #294478, #233a65);
+  background: linear-gradient(150deg, #334b8a, #2a3d72);
 }
+
 button:hover { border-color: var(--accent2); }
 button.danger:hover { border-color: var(--danger); }
 
 .gate-track {
-  margin-top: 0.7rem;
-  min-height: 54px;
-  border: 1px solid rgba(109, 152, 233, 0.28);
+  margin-top: 0.65rem;
+  min-height: 52px;
+  border: 1px solid rgba(123, 154, 236, 0.28);
   border-radius: 0.58rem;
-  background: rgba(17, 26, 43, 0.72);
+  background: rgba(18, 26, 46, 0.72);
   padding: 0.45rem;
   display: flex;
+  gap: 0.42rem;
   flex-wrap: wrap;
-  gap: 0.45rem;
   align-items: center;
 }
 
 .gate-pill {
-  border: 1px solid rgba(109, 152, 233, 0.42);
-  border-radius: 0.48rem;
-  padding: 0.22rem 0.46rem;
+  border: 1px solid rgba(123, 154, 236, 0.4);
+  border-radius: 0.46rem;
+  padding: 0.2rem 0.44rem;
+  background: rgba(35, 49, 84, 0.7);
   font-family: "Consolas", "Monaco", monospace;
   font-size: 0.79rem;
-  background: rgba(34, 52, 83, 0.7);
 }
 
 .gate-pill.active {
-  border-color: rgba(125, 230, 208, 0.88);
-  box-shadow: 0 0 0 1px rgba(125, 230, 208, 0.35) inset;
+  border-color: rgba(121, 232, 208, 0.92);
 }
-
-.canvas-wrap { margin-top: 0.65rem; }
 
 canvas {
   width: 100%;
   height: auto;
-  border: 1px solid rgba(109, 152, 233, 0.3);
+  border: 1px solid rgba(123, 154, 236, 0.3);
   border-radius: 0.6rem;
-  background: #101a2d;
+  background: #0f1730;
+  margin-top: 0.62rem;
 }
-
-canvas + canvas { margin-top: 0.6rem; }
 
 .panel { padding: 1rem; }
 .panel h2 { margin: 0.2rem 0 0.55rem; font-size: 1rem; }
@@ -126,9 +123,9 @@ canvas + canvas { margin-top: 0.6rem; }
 }
 
 .stats article {
-  border: 1px solid rgba(109, 152, 233, 0.26);
+  border: 1px solid rgba(123, 154, 236, 0.25);
   border-radius: 0.54rem;
-  background: rgba(24, 39, 62, 0.68);
+  background: rgba(27, 40, 71, 0.68);
   padding: 0.38rem 0.48rem;
 }
 
@@ -144,10 +141,10 @@ canvas + canvas { margin-top: 0.6rem; }
 
 pre {
   margin: 0 0 0.75rem;
-  border: 1px solid rgba(109, 152, 233, 0.26);
+  border: 1px solid rgba(123, 154, 236, 0.26);
   border-radius: 0.56rem;
-  background: rgba(17, 29, 47, 0.7);
-  min-height: 82px;
+  background: rgba(19, 30, 55, 0.72);
+  min-height: 84px;
   padding: 0.48rem;
   white-space: pre-wrap;
   font-family: "Consolas", "Monaco", monospace;
